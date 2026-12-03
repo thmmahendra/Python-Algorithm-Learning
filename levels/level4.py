@@ -77,7 +77,7 @@ if "city" in student:
 
 else:
     print("City does not exists")
-'''
+
 
 # Challenge #7
 # Word Frequency Using a Dictionary
@@ -96,5 +96,26 @@ for word in words:
         frequency[word] = 1
 
 print(frequency)
+'''
+
+# Challenge #8
+# Character Frequency Using a Dictionary
+
+word = input("Enter a word: ").lower()
+
+frequency = {}
+
+for character in word:
+    if character in frequency:
+        frequency[character] = frequency[character] + 1
+
+    else:
+        frequency[character] = 1
+
+print(frequency)
+
+
+
+
 
 
