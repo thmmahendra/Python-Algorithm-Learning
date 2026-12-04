@@ -96,7 +96,6 @@ for word in words:
         frequency[word] = 1
 
 print(frequency)
-'''
 
 # Challenge #8
 # Character Frequency Using a Dictionary
@@ -113,6 +112,25 @@ for character in word:
         frequency[character] = 1
 
 print(frequency)
+'''
+
+# Challenge #9
+# Number Frequency Using Dictrionary
+
+number = input("Enter a number: ").split()
+
+frequency = {}
+
+for num in number:
+    num = int(num)
+    if num in frequency:
+        frequency[num] = frequency[num] + 1
+
+    else:
+        frequency[num] = 1
+
+print(frequency)
+
 
 
 
