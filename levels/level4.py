@@ -112,7 +112,7 @@ for character in word:
         frequency[character] = 1
 
 print(frequency)
-'''
+
 
 # Challenge #9
 # Number Frequency Using Dictrionary
@@ -130,6 +130,25 @@ for num in number:
         frequency[num] = 1
 
 print(frequency)
+'''
+
+# Challenge #10
+# Vowel Frequency Using Dictrionary
+
+word = input("Enter a word: ").lower()
+
+vowel = {}
+
+for char in word:
+    if char in "aeiou":
+        if char in vowel:
+            vowel[char] = vowel[char] + 1
+
+        else:
+            vowel[char] = 1
+
+print(vowel)
+
 
 
 
