@@ -130,10 +130,9 @@ for num in number:
         frequency[num] = 1
 
 print(frequency)
-'''
 
 # Challenge #10
-# Vowel Frequency Using Dictrionary
+# Vowel Frequency Using Dictionary
 
 word = input("Enter a word: ").lower()
 
@@ -148,7 +147,23 @@ for char in word:
             vowel[char] = 1
 
 print(vowel)
+'''
+# Challenge #11
+# Constant Frequency Using Dictionary
 
+word = input("Enter a word: ").lower()
+
+constant = {}
+
+for char in word:
+    if char.isalpha() and char not in "aeiou":
+        if char in constant:
+            constant[char] = constant[char] + 1
+
+        else:
+            constant[char] = 1
+
+print(constant)
 
 
 
