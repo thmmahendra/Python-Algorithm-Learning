@@ -147,7 +147,7 @@ for char in word:
             vowel[char] = 1
 
 print(vowel)
-'''
+
 # Challenge #11
 # Constant Frequency Using Dictionary
 
@@ -164,6 +164,24 @@ for char in word:
             constant[char] = 1
 
 print(constant)
+'''
+
+# Challenge #12
+# Digit Frequency Using Dictionary
+
+number = input("Enter the number: ")
+
+frequency = {}
+
+for num in number:
+
+    if num in frequency:
+        frequency[num] = frequency[num] + 1
+
+    else:
+        frequency[num] = 1
+
+print(frequency)
 
 
 
