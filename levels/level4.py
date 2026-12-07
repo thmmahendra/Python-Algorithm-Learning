@@ -164,7 +164,6 @@ for char in word:
             constant[char] = 1
 
 print(constant)
-'''
 
 # Challenge #12
 # Digit Frequency Using Dictionary
@@ -182,6 +181,25 @@ for num in number:
         frequency[num] = 1
 
 print(frequency)
+'''
+# Challenge #13
+# First Repeating Character Using Dictionary
+
+word = input("Enter a word: ").lower()
+
+frequency = {}
+found = False
+
+for character in word:
+    if character in frequency:
+        print("First repeating character:", character)
+        found = True
+        break
+
+    else:
+        frequency[character] = 1
+if not found:
+    print("No repeating character")
 
 
 
